@@ -1,12 +1,12 @@
 ---
 layout: poem
-title: A Julia de Burgos
-author: Julia de Burgos
-editor: Alex Gil
-source: Ciudad Seva
+title: Sean's poem
+author: Sean Keenan
+editor: Emmett Keenan
+source: My mind
 ---
 
-- Ya las gentes murmuran que yo soy tu enemiga
+- this is me writing a poem
 - porque dicen que en verso doy al mundo mi yo.
 
 - Mienten, *Julia de Burgos*. Mienten, Julia de Burgos.
